@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire de Budget</title>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <h1>Gestion de Budget</h1>
+        <p class="subtitle">Suivez vos dépenses quotidiennes simplement</p>
+
+        <div class="input-group">
+            <input type="text" id="depense" placeholder="Nom de la dépense (ex: Transport)">
+            <input type="number" id="calculer" placeholder="Montant (FCFA)">
+        </div>
+
+        <div class="button-group">
+            <button id="ajouter" class="btn btn-add">Ajouter</button>
+            <button id="supprimer" class="btn btn-delete">Supprimer par nom</button>
+        </div>
+
+        <div id="list-expenses" class="expense-list"></div>
+
+        <div class="total-box">
+            <span>Total des dépenses :</span>
+            <strong id="montant-total">0 FCFA</strong>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
+
